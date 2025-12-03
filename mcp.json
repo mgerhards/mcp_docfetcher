@@ -1,0 +1,8 @@
+{
+  "name": "doc-fetcher",
+  "version": "1.0.0",
+  "entry": "server.py",
+  "permissions": {
+    "network": "*"
+  }
+}
